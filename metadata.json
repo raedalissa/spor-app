@@ -1,0 +1,6 @@
+{
+  "name": "YAVUZ27",
+  "description": "Professional Kickboxing & Boxing Academy management app with Manager & Student portals and Arabic RTL / Turkish LTR support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
