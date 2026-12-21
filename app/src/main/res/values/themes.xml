@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/yavuz_splash_background</item>
+    </style>
+
+    <style name="Theme.Yavuz27.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/yavuz_splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/yavuz_splash_launch_poster</item>
+        <item name="postSplashScreenTheme">@style/Theme.MyApplication</item>
+    </style>
+</resources>
